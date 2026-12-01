@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #000000;
+  padding: 10px;
+
+
+}
+
+.container > * {
+  border: 2px solid black;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.site-header,
+.site-footer {
+  background-color: #f4f4f4;
+  padding: 10px 0;
+  /* Add properties for flexbox below this comment */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Learners will add the rest of their CSS below this line */
+.navigation {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 30px;
+  padding: 50px;
+  align-items: stretch;
+}

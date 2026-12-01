@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<form>
+    <div>
+        <input type="checkbox" id="policy" name="policy" value="cancellation">
+        <label for="policy">Agree to cancellation policy</label>
+    </div>
+
+    <div>
+        <label for="Username">Username</label>
+        <input type="text" id="Username" name="username" required minlength="2">
+    </div>
+    <div>
+        <label for="Password">Password</label>
+        <input type="password" id="Password" name="password" required minlength="6">
+    </div>
+
+    <div>
+        <label for="Email">Email Address</label>
+        <input type="email" id="Email" name="Email">
+    </div>
+    <div>
+        <label for="count">Number of people</label>
+        <input type="number" id="count" name="count" minlength="1" maxlength="8">
+    </div>
+    <div>
+        <label for="date">Date</label>
+        <input  type="date" id="date" name="date">
+    </div>
+    <div>
+        <label for="rating">Rate the dish</label>
+        <input type="range" id="rating" name="rate" min="1" max="5" list="marks"
+        oninput="document.getElementById('out').value = this.value">
+        <output id="out" for="rating">3</output>
+    
+        <datalist id="marks">
+            <option value="1" label="1"></option>
+            <option value="2" label="2"></option>
+            <option value="3" label="3"></option>
+            <option value="4" label="4"></option>
+            <option value="5" label="5"></option>
+        </datalist>
+    </div>
+    <div>
+        <button type="submit" name="submit"> Submit Form </button>
+    </div>
+</form>
+</html>
