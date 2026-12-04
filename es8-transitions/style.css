@@ -1,0 +1,52 @@
+/* Universal selector for basic setup - assumed pre-existing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Styles for .items class - assumed pre-existing */
+.items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Learners will add the rest of their CSS below this line */
+
+.items li {
+  /* Step 1: Set font size for all li elements within .items */
+  font-size: 18px;
+  /* Step 2: Change text color for all li elements */
+  color: #2300bb;
+  /* Step 3: Background color for each li element */
+  background-color: #f591f1;
+  /* Step 4: Padding and margin for each li element */
+  padding: 10px;
+  margin: 10px;
+  /* Step 5: Border for each li element */
+  border-width: 1px;
+  border-color: #2300bb;
+  border-style: solid;
+  /* Step 6: Rounded corners for each li element */
+  border-radius: 8px;
+  /* Step 7: Set list-style-type property to None for each li element */
+  list-style-type: none;
+}
+
+
+/* Step 8 & 9: Interactive rule for even li elements - background color change on hover with transition */
+/* Apply a transition for background color change - combined with Step 8 */
+.items li:nth-child(even):hover {
+  background-color: #ff0fff;
+  transition: background-color 0.25s ease;
+}
+/* Step 10 & 11: Interactive rule for odd li elements - font size and weight change on hover */
+/* Ensure smooth transition for font size and weight - combined with Step 10 */
+
+.items li:nth-child(odd):hover {
+  font-size: 20px;
+  font-weight: bold;
+  transition: font-size 0.5s ease, font-weight 0.5s ease;
+}
